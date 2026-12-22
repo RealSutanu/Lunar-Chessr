@@ -180,7 +180,8 @@ ChessR Revival aims to preserve the original experience while keeping the interf
 
 ### Additional Features
 
-![Uploading image.png…]()
+<img width="388" height="668" alt="image" src="https://github.com/user-attachments/assets/0d081910-c461-44ce-ab45-673e22c68cfa" />
+
 
 
 <br/><br/><br/>
