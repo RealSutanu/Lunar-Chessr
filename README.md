@@ -153,7 +153,8 @@ ChessR Revival aims to preserve the original experience while keeping the interf
 
 ### Main Interface
 
-<!-- INSERT MAIN INTERFACE SCREENSHOT HERE -->
+<img width="1238" height="734" alt="image" src="https://github.com/user-attachments/assets/75eeca2f-e7de-4f66-8a84-088688946b0b" />
+
 
 <br/><br/><br/>
 
@@ -161,7 +162,8 @@ ChessR Revival aims to preserve the original experience while keeping the interf
 
 ### Arrow Visualization
 
-<!-- INSERT ARROW VISUALIZATION SCREENSHOT HERE -->
+<img width="1247" height="739" alt="image" src="https://github.com/user-attachments/assets/6a40ec30-a941-4169-b6a7-809795c956ad" />
+
 
 <br/><br/><br/>
 
@@ -169,7 +171,8 @@ ChessR Revival aims to preserve the original experience while keeping the interf
 
 ### Settings & Configuration
 
-<!-- INSERT SETTINGS SCREENSHOT HERE -->
+<img width="406" height="659" alt="image" src="https://github.com/user-attachments/assets/9158df1a-8439-4d3a-90ff-5c160fc559a4" />
+
 
 <br/><br/><br/>
 
@@ -177,7 +180,8 @@ ChessR Revival aims to preserve the original experience while keeping the interf
 
 ### Additional Features
 
-<!-- INSERT ADDITIONAL SCREENSHOTS HERE -->
+![Uploading image.png…]()
+
 
 <br/><br/><br/>
 
