@@ -4,22 +4,23 @@
 
 <h1>♟️ CHESSR REVIVAL</h1>
 
-<p><b><i>The original experience. Revived and accessible again.</i></b></p>
+<p><b><i>The original experience. Revived, restored, and locally accessible.</i></b></p>
 
 <p>
   <img src="https://img.shields.io/badge/PROJECT-REVIVAL-8B5CF6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SUBSCRIPTION-REMOVED-22C55E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OPERATION-LOCAL-3B82F6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE-16A34A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AUTHENTICATION-REMOVED-22C55E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SUBSCRIPTION-REMOVED-16A34A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SERVER-DEPENDENCY%20REMOVED-3B82F6?style=for-the-badge" />
 </p>
 
 <p>
   <a href="#-overview"><b>Overview</b></a> •
   <a href="#-features-at-a-glance"><b>Features</b></a> •
-  <a href="#-arrows--visualization"><b>Arrows</b></a> •
   <a href="#-local-operation"><b>Local Operation</b></a> •
+  <a href="#-arrows--visualization"><b>Arrows</b></a> •
   <a href="#-installation"><b>Installation</b></a> •
-  <a href="#-screenshots--preview"><b>Screenshots</b></a>
+  <a href="#-screenshots--preview"><b>Screenshots</b></a> •
+  <a href="#-legal-notice--project-independence"><b>Legal</b></a>
 </p>
 
 </div>
@@ -28,15 +29,17 @@
 
 ## 📖 Overview
 
-**ChessR Revival** brings the ChessR experience back to life.
+**ChessR is back. ♟️**
 
-This project focuses on restoring the original ChessR experience, removing subscription requirements, and making its supported features accessible through local operation.
+ChessR Revival is an independent community revival project focused on bringing the ChessR experience back after the shutdown of its original online infrastructure.
 
-The revival is built around accessibility, functionality, and a straightforward user experience.
+Following the takedown and discontinuation of **chessr.io**, the original authentication and server-dependent connection systems are no longer part of this revival.
 
-No recurring subscription. No unnecessary feature restrictions. A restored ChessR experience.
+The project focuses on restoring supported functionality through local operation, removing subscription requirements, and eliminating dependencies on the original ChessR authentication infrastructure.
 
-> ♻️ **A revival focused on bringing ChessR back, restoring its features, and making the experience accessible again.**
+The goal is simple: preserve the experience, restore functionality, and make ChessR accessible again.
+
+> ♻️ No original server dependency. No subscription requirement. No original authentication requirement. Just the revived ChessR experience.
 
 ---
 
@@ -45,94 +48,102 @@ No recurring subscription. No unnecessary feature restrictions. A restored Chess
 | | Feature | Highlights |
 |:-:|---|---|
 | ♻️ | **Revival** | Restored ChessR experience |
-| 🔓 | **Subscription** | Subscription requirement removed |
+| 🔓 | **Subscription** | Subscription requirements removed |
+| 🔐 | **Authentication** | Original authentication removed |
+| 🌐 | **Server Connection** | Original chessr.io dependency removed |
 | 💻 | **Local Operation** | Supported functionality operates locally |
-| 🏹 | **Arrows** | Restored move-arrow visualization |
-| 🌐 | **Public Matches** | Arrow rendering supported on compatible public matches |
-| ⚙️ | **Configuration** | Access to available feature settings |
+| 🏹 | **Arrow Visualization** | Restored move-arrow rendering |
+| ♟️ | **Public Matches** | Arrow rendering on compatible public matches |
+| ⚙️ | **Configuration** | Available feature settings |
 | 🎨 | **Interface** | Restored ChessR interface |
-| ⚡ | **Accessibility** | No subscription activation requirement |
-| 🧩 | **Compatibility** | Support for compatible chess environments |
+| ⚡ | **Accessibility** | No original account activation requirement |
 
 ---
 
-## 🧭 Project Highlights
+## ♻️ The Revival
 
-| Component | Description |
+The original ChessR experience relied on online infrastructure, including its website, authentication, and subscription-related systems.
+
+With the discontinuation of chessr.io, those services are no longer available.
+
+ChessR Revival takes a different approach.
+
+Rather than relying on the original online infrastructure, the revival focuses on restoring supported functionality locally.
+
+### What's Changed?
+
+| Original Component | Revival Status |
 |---|---|
-| ♟️ **ChessR Core** | Revived ChessR functionality |
-| 🔓 **Access System** | Subscription restrictions removed |
-| 💻 **Local System** | Local feature availability |
-| 🏹 **Arrow Renderer** | Move visualization and arrow display |
-| 🌐 **Match Compatibility** | Supported public-match environments |
-| ⚙️ **Settings** | Available configuration options |
-| 🎨 **User Interface** | Restored interface and controls |
-
----
-
-## 🏹 Arrows & Visualization
-
-One of the important parts of the ChessR Revival is restoring arrow visualization.
-
-Move arrows provide a visual way to understand candidate moves and board suggestions.
-
-### Arrow Functionality
-
-- Arrow rendering on compatible chessboards.
-- Support for compatible public matches.
-- Visual move indicators.
-- Board-based visualization.
-- Improved accessibility of move information.
-
-> **Note:** Arrow availability depends on the supported chess platform and board compatibility.
-
----
-
-## 🔓 Subscription Removal
-
-ChessR Revival removes the original subscription requirement from the revived experience.
-
-### What's Different?
-
-| Original Experience | ChessR Revival |
-|---|---|
-| Subscription requirement | Removed |
-| Restricted feature access | Restored supported access |
-| Subscription activation | Not required |
-| Recurring payment | Not required |
-| Local functionality | Available |
-
-The objective is to make supported functionality accessible without recurring subscription requirements.
+| chessr.io authentication | ❌ Removed |
+| Original server connection | ❌ Removed |
+| Server-side account verification | ❌ Removed |
+| Subscription requirement | ❌ Removed |
+| Subscription activation | ❌ Removed |
+| Local feature functionality | ✅ Restored |
+| Supported arrow visualization | ✅ Available |
 
 ---
 
 ## 💻 Local Operation
 
-ChessR Revival is designed to make its supported functionality available locally.
+One of the central aspects of ChessR Revival is its local-first approach.
+
+Supported functionality is designed to operate locally instead of relying on the original ChessR servers.
 
 ### Local Functionality
 
-- Local feature availability.
-- No subscription activation requirement.
-- Local configuration where supported.
-- Reduced dependency on external services.
-- Restored access to supported functionality.
+- 💻 Locally accessible features.
+- 🔓 No subscription activation requirement.
+- 🔐 No original ChessR authentication.
+- 🌐 No original chessr.io server connection.
+- ⚙️ Local configuration where supported.
+- ♟️ Restored supported functionality.
 
-*Local operation does not necessarily mean every external website integration or network-dependent component works without an internet connection.*
+**Important:** Local operation does not mean every external website integration works without an internet connection. Supported chess platforms and external integrations may still require connectivity.
 
 ---
 
-## 🖥️ User Interface
+## 🏹 Arrows & Visualization
 
-The revived experience aims to retain the familiar ChessR functionality while keeping its controls accessible.
+Arrow visualization is one of the important parts of the revived ChessR experience.
+
+### Arrow Functionality
+
+- Move-arrow rendering.
+- Visual move indicators.
+- Support for compatible public-match boards.
+- Board-based visualization.
+- Restored arrow functionality.
+
+The goal is to preserve the original visual experience while maintaining compatibility with supported chess environments.
+
+---
+
+## 🧩 Core Components
+
+| Component | Description |
+|---|---|
+| ♟️ **ChessR Core** | Revived core functionality |
+| 🔐 **Authentication Layer** | Original authentication dependency removed |
+| 🌐 **Connection Layer** | Original chessr.io dependency removed |
+| 🏹 **Arrow Renderer** | Move visualization |
+| ⚙️ **Configuration** | Available local settings |
+| 🎨 **Interface** | ChessR user interface |
+
+---
+
+## 🖥️ Interface & Experience
+
+ChessR Revival aims to preserve the original experience while keeping the interface accessible.
 
 ### Interface Priorities
 
-- Clean and accessible controls.
-- Straightforward navigation.
-- Organized feature settings.
+- Clean and straightforward interface.
+- Accessible feature controls.
+- Restored functionality.
 - Consistent visual presentation.
-- Reliable interaction with supported chess environments.
+- Local configuration.
+- Reliable interaction with supported environments.
 
 ---
 
@@ -142,29 +153,35 @@ The revived experience aims to retain the familiar ChessR functionality while ke
 
 ### Main Interface
 
-<img src="docs/images/dashboard.png" width="90%" alt="ChessR Revival Main Interface" />
+<!-- INSERT MAIN INTERFACE SCREENSHOT HERE -->
 
-*Main ChessR Revival interface.*
+<br/><br/><br/>
 
 ---
 
 ### Arrow Visualization
 
-<img src="docs/images/arrows.png" width="90%" alt="ChessR Revival Arrow Visualization" />
+<!-- INSERT ARROW VISUALIZATION SCREENSHOT HERE -->
 
-*Move arrows and board visualization.*
+<br/><br/><br/>
 
 ---
 
 ### Settings & Configuration
 
-<img src="docs/images/settings.png" width="90%" alt="ChessR Revival Settings" />
+<!-- INSERT SETTINGS SCREENSHOT HERE -->
 
-*Feature settings and configuration.*
+<br/><br/><br/>
+
+---
+
+### Additional Features
+
+<!-- INSERT ADDITIONAL SCREENSHOTS HERE -->
+
+<br/><br/><br/>
 
 </div>
-
-> 📸 Replace the screenshot paths with your actual project screenshots.
 
 ---
 
@@ -172,9 +189,9 @@ The revived experience aims to retain the familiar ChessR functionality while ke
 
 ### Requirements
 
-- A supported desktop browser.
+- Supported desktop browser.
 - ChessR Revival release files.
-- A compatible chess platform.
+- Compatible chess platform.
 
 ### Setup
 
@@ -183,36 +200,37 @@ The revived experience aims to retain the familiar ChessR functionality while ke
 3. Open your browser's extension management page.
 4. Enable Developer Mode if required.
 5. Load the extension using the provided installation format.
-6. Open the extension.
+6. Open ChessR Revival.
 7. Configure the available settings.
 
-*Exact installation steps depend on the release format.*
+*Installation instructions may vary depending on the release format.*
 
 ---
 
 ## ⚙️ Configuration
 
-ChessR Revival provides access to its supported functionality through its available configuration interface.
+ChessR Revival provides access to supported features through its configuration interface.
 
-Configuration priorities include:
+Configuration focuses on:
 
 - Feature accessibility.
-- Interface preferences.
 - Arrow visualization.
+- Interface preferences.
 - Local settings.
 - Supported platform compatibility.
 
 ---
 
-## 🛠️ Project Goals
+## 🎯 Project Goals
 
 | | Goal | Description |
 |:-:|---|---|
-| ♻️ | **Revival** | Bring ChessR back to life. |
+| ♻️ | **Revival** | Bring ChessR back after its original shutdown. |
 | 🔓 | **Accessibility** | Remove subscription restrictions. |
-| 💻 | **Local First** | Keep supported features locally available. |
-| ⚡ | **Reliability** | Focus on stable functionality. |
-| 🎨 | **Experience** | Maintain an accessible interface. |
+| 🔐 | **Independence** | Remove original authentication dependencies. |
+| 💻 | **Local First** | Keep supported functionality locally accessible. |
+| ⚡ | **Reliability** | Maintain stable functionality. |
+| 🎨 | **Experience** | Preserve the ChessR experience. |
 
 ---
 
@@ -221,55 +239,145 @@ Configuration priorities include:
 <details>
 <summary><b>Is ChessR Revival free?</b></summary>
 
-Yes. The revived version removes the subscription requirement.
+Yes. Subscription requirements have been removed from the revival.
 
 </details>
 
 <details>
-<summary><b>Does it require a subscription?</b></summary>
+<summary><b>Does it require a ChessR account?</b></summary>
 
-No subscription activation or recurring payment is required for the restored features.
-
-</details>
-
-<details>
-<summary><b>Does it support public matches?</b></summary>
-
-Arrow visualization is supported on compatible public-match boards. Platform restrictions and compatibility still apply.
+No. The original ChessR authentication system is not required.
 
 </details>
 
 <details>
-<summary><b>Does everything work locally?</b></summary>
+<summary><b>Does it connect to chessr.io?</b></summary>
 
-Supported local functionality is designed to work without subscription activation. External integrations may still require connectivity.
+No. The original chessr.io connection dependency has been removed following the server discontinuation.
 
 </details>
 
 <details>
-<summary><b>Is this the original ChessR?</b></summary>
+<summary><b>Does it work locally?</b></summary>
 
-This is an independent revival project intended to restore the ChessR experience.
+Supported functionality is designed to operate locally without depending on the original ChessR servers.
+
+</details>
+
+<details>
+<summary><b>Are arrows supported on public matches?</b></summary>
+
+Arrow rendering is supported on compatible public-match boards. Users should follow the applicable platform rules.
+
+</details>
+
+<details>
+<summary><b>Is this officially maintained by ChessR?</b></summary>
+
+No. This is an independent community revival project and is not affiliated with the original developers.
+
+</details>
+
+<details>
+<summary><b>Does the revival require subscription activation?</b></summary>
+
+No. Subscription activation is not required for the restored features.
 
 </details>
 
 ---
 
-## ⚠️ Disclaimer
+## ⚖️ Legal Notice & Project Independence
 
-- ChessR Revival is an independent community revival project.
-- It is not officially affiliated with the original ChessR developers unless explicitly stated.
-- All trademarks and original assets remain the property of their respective owners.
-- Users are responsible for following the rules of the chess platforms they use.
-- Compatibility and feature availability may vary between versions.
+ChessR Revival is an independent, community-driven project intended to preserve and restore locally available functionality.
+
+This project is developed and maintained independently and does not claim to represent the original ChessR service or its previous operators.
+
+### 🏛️ Independence & Non-Affiliation
+
+- ChessR Revival is not an official product, service, or continuation operated by the original ChessR developers.
+- This project is not affiliated with, endorsed by, sponsored by, or officially connected to chessr.io or its previous operators.
+- The ChessR name is used solely to identify the project being revived.
+- All applicable trademarks, branding rights, and intellectual property rights remain with their respective owners.
+- No official partnership, authorization, or endorsement is implied.
+
+### 🌐 Infrastructure & Authentication
+
+Following the discontinuation of the original chessr.io infrastructure, this revival does not intend to impersonate, recreate, or represent the original online service.
+
+The revival removes dependencies on the original:
+
+- Authentication services.
+- Subscription verification systems.
+- Account activation requirements.
+- Server-side feature access.
+- chessr.io connection infrastructure.
+
+The project focuses on locally available functionality rather than representing itself as the original online ChessR service.
+
+### ©️ Intellectual Property
+
+- All third-party trademarks, names, and logos remain the property of their respective owners.
+- Third-party libraries and components remain subject to their respective licenses.
+- Original source code, assets, and protected materials are distributed only where permission, ownership, or applicable licensing allows.
+- No ownership of intellectual property belonging to the original ChessR developers is claimed.
+- Any third-party components included in the project must retain applicable license notices and attribution.
+
+### 🛡️ Responsible Use
+
+Users are responsible for ensuring that their use of ChessR Revival complies with:
+
+- Applicable local and international laws.
+- Intellectual property rights.
+- Third-party software licenses.
+- The terms and policies of external chess platforms.
+- Any applicable competition and fair-play rules.
+
+This project does not grant permission to bypass third-party platform restrictions or violate their terms of service.
+
+### 📜 No Warranty
+
+ChessR Revival is provided on an **"AS IS"** and **"AS AVAILABLE"** basis, to the extent permitted by applicable law.
+
+The maintainers make no warranties regarding:
+
+- Continuous availability.
+- Compatibility with every browser or platform.
+- Error-free operation.
+- Future maintenance or updates.
+- Availability of third-party services.
+
+Users assume responsibility for their use of the software, subject to applicable law.
+
+### 📩 Rights & Legal Concerns
+
+If a rights holder believes that material distributed in this repository infringes their intellectual property rights, they may contact the repository maintainer with:
+
+1. Identification of the material concerned.
+2. Identification of the relevant intellectual property rights.
+3. The specific repository location or file.
+4. Supporting information establishing their rights.
+5. Contact information for further communication.
+
+Legitimate concerns will be reviewed and addressed appropriately, including removal or modification of disputed material where necessary.
+
+### 🔍 Repository Transparency
+
+This repository aims to clearly distinguish independently developed revival components from third-party software and materials.
+
+Where applicable, source attribution, third-party licenses, and acknowledgements should be maintained alongside the relevant components.
+
+> **Important:** This legal notice describes the project's independence and intended scope. It does not override copyright, trademark, licensing, or other applicable legal requirements.
 
 ---
 
 ## ❤️ Credits & Acknowledgements
 
-Thanks to the original ChessR project and everyone who contributed to its development.
+Special thanks to the original ChessR project and everyone who contributed to its development.
 
-This revival exists to bring the experience back and make its supported features accessible again.
+The original infrastructure may be gone, but the experience deserves to be preserved.
+
+ChessR Revival is an independent effort to keep supported functionality accessible and give the project a new chapter.
 
 ---
 
@@ -277,10 +385,10 @@ This revival exists to bring the experience back and make its supported features
 
 # ♟️ CHESSR REVIVAL
 
-**Restored. Accessible. Revived.**
+**No Original Servers. No Subscriptions. No Authentication.**
 
-*ChessR isn't forgotten. It's back.*
+### The ChessR experience lives on.
 
-<sub>Community Revival Project</sub>
+<sub>Independent Community Revival Project</sub>
 
 </div>
